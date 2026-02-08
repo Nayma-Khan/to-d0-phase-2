@@ -1,0 +1,25 @@
+# .prettierignore
+# Ignore artifacts:
+build/
+dist/
+.next/
+out/
+coverage/
+
+# Ignore automatically generated files
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Ignore configuration files if you don't want them formatted
+.git/
+.idea/
+.vscode/
+
+# Ignore specific file types
+*.min.js
+*.css
+*.scss
+*.less
+*.log*
